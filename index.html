@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Portfolio Header - Web Designer</title>
+
+</head>
+<body>
+    <section class="header-section" role="banner">
+        <!-- Background decorations -->
+        <div class="splatter splatter-1" aria-hidden="true"></div>
+        <div class="splatter splatter-2" aria-hidden="true"></div>
+        <div class="splatter splatter-3" aria-hidden="true"></div>
+
+        <!-- Floating spheres -->
+        <div class="sphere sphere-1" aria-hidden="true"></div>
+        <div class="sphere sphere-2" aria-hidden="true"></div>
+        <div class="sphere sphere-3" aria-hidden="true"></div>
+
+        <!-- Navigation -->
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="logo">Ahmed Amin</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-instagram"/></svg>
+                </a>
+                <a href="https://github.com/Ahmedaminn1" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-github"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/ahmed-aminn/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hi, I'm Ahmed Amin,</p>
+                <h1 class="main-title">
+                    <span>I'M A Front-End</span>
+                    <span>Developer</span>
+                </h1>
+                <p class="description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+                    vulputate libero et velit interdum, ac aliquet odio mattis.
+                </p>
+                <a href="https://www.linkedin.com/in/ahmed-aminn/" class="cta-button" target="_blank" rel="noopener noreferrer">View My LinkedIn Profile</a>
+            </div>
+
+            <div class="character-container">
+                <!-- width/height set to prevent CLS; alt filled for accessibility -->
+                <div class="character-placeholder">
+                    <img src="images/image.png" alt="Ahmed Amin — Front-End Developer" width="400" height="400" loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── About ── -->
+    <section class="about-section" id="about" aria-labelledby="about-head">
+        <h2 class="section-title" id="about-head">About Me</h2>
+        <p class="section-subtitle">Get to know more about who I am and what I do</p>
+
+        <div class="about-content">
+            <div class="about-image">
+                <!-- lazy-loaded; dimensions prevent layout shift -->
+                <img src="images/ph.jpg" alt="A photo of Ahmed Amin" width="450" height="500" loading="lazy">
+            </div>
+
+            <div class="about-text">
+                <h3>I'm Ahmed Amin, A Front-End Developer</h3>
+                <p>
+                    I'm a passionate web designer and developer with a keen eye for creating
+                    beautiful, functional, and user-centered digital experiences. With several
+                    years of experience in the field, I've had the pleasure of working on diverse
+                    projects ranging from small business websites to large-scale web applications.
+                </p>
+                <p>
+                    My approach combines creative design thinking with technical expertise to
+                    deliver solutions that not only look great but also perform exceptionally.
+                    I believe in continuous learning and staying updated with the latest web
+                    technologies and design trends.
+                </p>
+
+                <!-- role="list" kept; aria typo fixed -->
+                <div class="about-stats" role="list" aria-label="Statistics">
+                    <div class="stat-box" role="listitem">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-box" role="listitem">
+                        <span class="stat-number">1+</span>
+                        <span class="stat-label">Years Exp</span>
+                    </div>
+                    <div class="stat-box" role="listitem">
+                        <span class="stat-number">30+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Skills ── -->
+    <section class="skills-section" id="skills" aria-labelledby="skills-head">
+        <h2 class="section-title" id="skills-head">My Skills</h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+
+        <div class="skills-container">
+            <div class="skills-grid">
+                <!-- Each card: icon, name, level, progress bar -->
+                <div class="skill-card">
+                    <div class="skill-icon html-icon" aria-hidden="true">H</div>
+                    <h3 class="skill-name">HTML5</h3>
+                    <p class="skill-level">Advanced</p>
+                    <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency">
+                        <div class="skill-progress" style="width: 95%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon css-icon" aria-hidden="true">C</div>
+                    <h3 class="skill-name">CSS3</h3>
+                    <p class="skill-level">Advanced</p>
+                    <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon js-icon" aria-hidden="true">JS</div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <p class="skill-level">Advanced</p>
+                    <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon react-icon" aria-hidden="true">R</div>
+                    <h3 class="skill-name">React</h3>
+                    <p class="skill-level">Intermediate</p>
+                    <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="React proficiency">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon node-icon" aria-hidden="true">N</div>
+                    <h3 class="skill-name">Node.js</h3>
+                    <p class="skill-level">Intermediate</p>
+                    <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Node.js proficiency">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Projects ── -->
+    <section class="projects-section" id="projects" aria-labelledby="projects-head">
+        <h2 class="section-title" id="projects-head">My Projects</h2>
+        <p class="section-subtitle">A selection of my recent work</p>
+
+        <div class="projects-container">
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">Social Application Website</div>
+                    <div class="project-info">
+                        <h3 class="project-title">Social Application Website</h3>
+                        <p class="project-description">
+                            A fully responsive Social Application platform with Add Posts, Comments,
+                            filters, and a secure Authentication system.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TailwindCSS</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">ES6+</span>
+                            <span class="tag">Shadcn UI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://social-app-3kwc.vercel.app/login" target="_blank" rel="noopener noreferrer" class="project-link">View Live</a>
+                            <a href="https://github.com/Ahmedaminn1/social-app" target="_blank" rel="noopener noreferrer" class="project-link secondary">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">Weather Application</div>
+                    <div class="project-info">
+                        <h3 class="project-title">Weather Application</h3>
+                        <p class="project-description">
+                            A weather app that provides real-time, hyperlocal, and forecasted meteorological data—including temperature, precipitation, wind speed, and UV index—directly to mobile or desktop devices.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://weather-app-two-gilt-47.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">View Live</a>
+                            <a href="https://github.com/Ahmedaminn1/weather-app" target="_blank" rel="noopener noreferrer" class="project-link secondary">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">CRUD System</div>
+                    <div class="project-info">
+                        <h3 class="project-title">CRUD System</h3>
+                        <p class="project-description">
+                            A CRUD system application that uses the four fundamental operations of persistent data storage: Create, Read, Update, and Delete.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">React.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://crud-project-eta-seven.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">View Live</a>
+                            <a href="https://github.com/Ahmedaminn1/CRUD-project" target="_blank" rel="noopener noreferrer" class="project-link secondary">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section class="contact-section" id="contacts" aria-labelledby="contact-head">
+        <h2 class="section-title" id="contact-head">Get In Touch</h2>
+        <p class="section-subtitle">Have a project in mind? Let's work together!</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3 class="contact-info-title">Let's talk about everything!</h3>
+                <p class="contact-info-text">
+                    Don't like forms? Send me an email directly or connect with me on social media.
+                    I'm always excited to discuss new projects and opportunities.
+                </p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">📧</div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p><a href="mailto:ahmedamin@gmail.com">ahmedamin@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">📱</div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+20106859403">+20 1068594037</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">📍</div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p>Cairo, Egypt</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <h4>Follow Me</h4>
+                    <div class="social-links-large">
+                        <a href="https://instagram.com" class="social-link-large" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-instagram"/></svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://github.com/Ahmedaminn1" class="social-link-large" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-github"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ahmed-aminn/" class="social-link-large" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://twitter.com" class="social-link-large" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-twitter"/></svg>
+                            <span>Twitter</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form class="contact-form" method="post">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Ahmed Amin" autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Ahmedamin@example.com" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Discussion" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Send Message
+                        <span class="button-arrow" aria-hidden="true">→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <!-- role corrected: "contentinfo" (no hyphen) -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Ahmed Amin</h3>
+                <p>Building digital experiences that matter.</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#about">Web Design</a></li>
+                        <li><a href="#projects">Web Development</a></li>
+                        <li><a href="#skills">UI/UX Design</a></li>
+                        <li><a href="#contacts">Consulting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://github.com/Ahmedaminn1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/ahmed-aminn/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ahmed Amin. All rights reserved.</p>
+            <p>For inquiries, call me.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
